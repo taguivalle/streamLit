@@ -1,0 +1,5 @@
+/* ESTILOS FORMULARIOS - Proyecto Atrium */
+.stTextInput > div > div > input { border-radius: 8px; border: 1px solid #ced4da; padding: 10px; transition: border-color 0.3s ease; }
+.stTextInput > div > div > input:focus { border-color: #667eea; box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2); }
+.stSelectbox > div > div > div { border-radius: 8px; border: 1px solid #ced4da; }
+.stLabel { font-weight: 600; color: #2c3e50; margin-bottom: 5px; }

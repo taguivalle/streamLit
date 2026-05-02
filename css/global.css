@@ -1,0 +1,126 @@
+/* ============================================
+   ESTILOS GLOBALES - Proyecto Atrium (Versión Corregida)
+   ============================================ */
+
+/* Fondo BLANCO para toda la app */
+.stApp {
+    background-color: #ffffff !important;
+}
+
+/* TEXTO OSCURO para que sea visible (General) */
+body,
+p,
+span,
+div,
+label,
+.stMarkdown,
+.stText,
+.stHeading,
+.stHeader,
+.stSubheader {
+    color: #2c3e50 !important;
+}
+
+/* Títulos visibles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #2c3e50 !important;
+    text-shadow: none !important;
+}
+
+/* Inputs de texto */
+.stTextInput>div>div>input {
+    color: #2c3e50 !important;
+    background-color: #ffffff !important;
+}
+
+/* Number Input (Edad) - Corregir botones +/- */
+.stNumberInput input {
+    color: #2c3e50 !important;
+    background-color: #ffffff !important;
+}
+
+/* Forzar color de los botones +/- del number input */
+.stNumberInput button {
+    color: #2c3e50 !important;
+    background-color: #f0f0f0 !important;
+}
+
+/* Selectbox (Indicativos) - Corregir opciones */
+.stSelectbox>div>div>div {
+    color: #2c3e50 !important;
+    background-color: #ffffff !important;
+}
+
+/* Opciones del dropdown */
+.stSelectbox ul {
+    color: #2c3e50 !important;
+    background-color: #ffffff !important;
+}
+
+.stSelectbox li {
+    color: #2c3e50 !important;
+    background-color: #ffffff !important;
+}
+
+.stSelectbox li:hover {
+    background-color: #f0f0f0 !important;
+}
+
+/* Checkbox y Radio */
+.stCheckbox label,
+.stRadio label {
+    color: #2c3e50 !important;
+}
+
+.stCheckbox input[type="checkbox"] {
+    accent-color: #667eea;
+    /* Color del check */
+}
+
+/* Date Input */
+.stDateInput input {
+    color: #2c3e50 !important;
+    background-color: #ffffff !important;
+}
+
+/* Labels */
+.stLabel {
+    color: #2c3e50 !important;
+    font-weight: 600;
+}
+
+/* Botones */
+.stButton>button {
+    color: white !important;
+}
+
+/* Alertas y mensajes */
+.stAlert,
+.stError,
+.stSuccess,
+.stWarning,
+.stInfo {
+    color: #2c3e50 !important;
+    background-color: #f8f9fa !important;
+    /* Fondo claro para alertas */
+}
+
+/* Gráficos y Mapas - Asegurar fondo blanco */
+.stChart,
+.stMap,
+.stPlotlyChart,
+.stAltairChart {
+    background-color: #ffffff !important;
+}
+
+/* Ejes y etiquetas de gráficos */
+.stChart svg text,
+.stMap svg text {
+    fill: #2c3e50 !important;
+    color: #2c3e50 !important;
+}
